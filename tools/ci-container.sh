@@ -4,7 +4,7 @@
 # this repository: .deps/ui and .deps/agents (CI clones them there).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-image="elixir@sha256:f24f6348953c1e7d2df22cf33c8290f1471c759fa081d2f8f7d21e7556d8e396"
+image="public.ecr.aws/docker/library/elixir@sha256:f24f6348953c1e7d2df22cf33c8290f1471c759fa081d2f8f7d21e7556d8e396"
 exec docker run --rm \
   -e MIX_ENV=test \
   -e HEALS_UI_PATH="${HEALS_UI_PATH-/work/.deps/ui}" \
