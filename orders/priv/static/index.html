@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orders</title>
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header>
+    <span id="who"></span> · <a href="/out">sign out</a>
+  </header>
+  <main id="page">
+    <h1 data-ui-id="orders.title">Orders</h1>
+    <p data-ui-id="orders.note">Orders from the last 7 days.</p>
+    <div class="panels">
+      <section data-ui-id="orders.failed">
+        <h2>Failed</h2>
+        <ul><li>#1042 · card declined</li><li>#1047 · address not found</li></ul>
+      </section>
+      <section data-ui-id="orders.list">
+        <h2>All orders</h2>
+        <ul><li>#1040 · shipped</li><li>#1041 · shipped</li><li>#1042 · failed</li><li>#1043 · packing</li></ul>
+      </section>
+      <section data-ui-id="orders.totals">
+        <h2>Totals</h2>
+        <p>48 orders · €3,912</p>
+      </section>
+    </div>
+  </main>
+  <aside>
+    <form id="ask">
+      <label for="request">Change this page</label>
+      <input id="request" maxlength="500" placeholder="hide the failed orders" required>
+      <select id="audience">
+        <option value="me">for me</option>
+        <option value="team">for my team</option>
+        <option value="everyone">for everyone</option>
+      </select>
+      <select id="lifetime">
+        <option value="preview">until I reload</option>
+        <option value="session">until I sign out</option>
+        <option value="saved">keep it</option>
+      </select>
+      <button>Ask</button>
+    </form>
+    <p id="status" role="status"></p>
+    <ol id="mine"></ol>
+  </aside>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

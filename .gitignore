@@ -1,0 +1,6 @@
+_build/
+deps/
+.ci/
+.deps/
+*.ez
+erl_crash.dump
